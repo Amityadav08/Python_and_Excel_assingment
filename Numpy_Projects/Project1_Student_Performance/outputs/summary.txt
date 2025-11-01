@@ -1,0 +1,46 @@
+
+SECTION 1: BASIC NUMPY OPERATIONS
+Shape: (6, 5)
+Data Type: float64
+Dimensions: 2
+Student 3 scores: [90.0, 88.0, 94.0, 91.0, 89.0]
+Computer Science scores: [91.0, 77.0, 89.0, 66.0, 82.0, 76.0]
+
+SECTION 2: STATISTICAL ANALYSIS
+Student-wise averages: [86.8, 78.2, 90.4, 68.2, 82.6, 72.2]
+Max per subject: [90.0, 88.0, 94.0, 91.0, 91.0]
+Min per subject: [65.0, 69.0, 72.0, 68.0, 66.0]
+Ranking (Best to Worst, 1-indexed): [3, 1, 5, 2, 6, 4]
+Standard Deviation per Subject: [8.23, 6.72, 8.33, 9.15, 8.43]
+
+SECTION 3: WEIGHTED SCORES & PERFORMANCE INDEX
+Weights used: [0.3, 0.25, 0.2, 0.15, 0.1]
+Weighted scores: [85.7, 78.5, 90.35, 68.2, 82.0, 71.75]
+
+SECTION 4: NORMALIZATION (Z-Score)
+Mean per subject: [78.  , 77.83, 82.83, 79.83, 80.17]
+Std per subject:  [8.23, 6.72, 8.33, 9.15, 8.43]
+First two rows of normalized scores:
+[[ 0.851  0.025  1.1    0.892  1.284]
+ [-0.243  0.769 -0.34  -0.528 -0.375]]
+
+SECTION 5: ADVANCED LINEAR ALGEBRA APPLICATIONS
+New Weight Vector (x): [0.004989, 1.13685 , 1.803279]
+Inverse of correlation matrix:
+[[ 3.899072 -2.504166 -0.98786 ]
+ [-2.504166  4.660795 -1.868603]
+ [-0.98786  -1.868603  3.302785]]
+Covariance Matrix:
+[[ 81.2    54.     80.4    85.6    80.2  ]
+ [ 54.     54.167  53.167  55.567  45.033]
+ [ 80.4    53.167  83.367  88.767  80.233]
+ [ 85.6    55.567  88.767 100.567  84.833]
+ [ 80.2    45.033  80.233  84.833  85.367]]
+
+======================================================================
+SUMMARY INSIGHTS
+======================================================================
+Top Student (by average): Student 3 with avg 90.40
+Lowest Student (by average): Student 4 with avg 68.20
+Best Subject (max mean): Chemistry (82.83)
+Most Variable Subject (std): English (9.15)
